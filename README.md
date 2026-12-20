@@ -9,9 +9,9 @@ Please make sure to give credit when using any assets.
 
 ## GFX
 ### Battle Sprites
-- [Nuuk's dropbox](https://www.dropbox.com/scl/fo/8h5gwdssttyouxgrg7lon/AHRKMF4TRd20yxpFoh5kb7A?rlkey=k6a8dcje8lwjl539kw0qgyyv7&e=2&dl=0)
-- [Sage's dropbox](https://www.dropbox.com/scl/fo/0kwypbhzrf0w9zdokqsg6/AILZDrU2nBq2GovvRSWkslk/PokeCrystal?rlkey=d65p3m2acjizk9wuv3n8iz1o4&e=1&subfolder_nav_tracking=1&dl=0)
-- [Iaco's dropbox](https://www.dropbox.com/scl/fo/guogf4hgu4612enrl421q/AA1RctpkKEWlAgV5-vrOI-s?rlkey=df204cr67a3758jc36cbo1dxw&e=1&st=10034t1n&dl=0)
+- [Nuuk's Battle Pics dropbox](https://www.dropbox.com/scl/fo/8h5gwdssttyouxgrg7lon/AHRKMF4TRd20yxpFoh5kb7A?rlkey=k6a8dcje8lwjl539kw0qgyyv7&e=2&dl=0)
+- [Sage's Battle Pics dropbox](https://www.dropbox.com/scl/fo/0kwypbhzrf0w9zdokqsg6/AILZDrU2nBq2GovvRSWkslk/PokeCrystal?rlkey=d65p3m2acjizk9wuv3n8iz1o4&e=1&subfolder_nav_tracking=1&dl=0)
+- [Iaco's Battle Pics dropbox](https://www.dropbox.com/scl/fo/guogf4hgu4612enrl421q/AA1RctpkKEWlAgV5-vrOI-s?rlkey=df204cr67a3758jc36cbo1dxw&e=1&st=10034t1n&dl=0)
 - [LuigiTKO's Party Menu icons for Gen 1-9](https://drive.google.com/drive/folders/1-bV3DaWj43VI-Evmb_mmeDQu4LbndxSt)
 
 ### GFX Tools
